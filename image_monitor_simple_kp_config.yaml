@@ -1,0 +1,18 @@
+com_output:
+  auto_reconnect: true
+  baudrate: 9600
+  port: COM3
+  reconnect_interval: 5.0
+  timeout: 1.0
+csv_file: keypoint_fc.csv
+processing:
+  cleanup_temp: true
+  delete_after_process: false
+  instant_copy: true
+  max_wait_time: 5.0
+  models_dir: models
+  output_dir: results
+  retry_interval: 0.1
+  temp_dir: processing_temp
+  visualize: true
+watch_folder: image_input
